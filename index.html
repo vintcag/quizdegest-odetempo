@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Diagnóstico de Gestão de Tempo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <h1>Diagnóstico de Gestão de Tempo</h1>
+  <div class="container">
+    <form id="quizForm">
+      <div class="question">
+        <p>1. Tenho certesa das minhas tarefas do dia.</p>
+        <label><input type="radio" name="q1" value="1" required> Nunca</label>
+        <label><input type="radio" name="q1" value="2"> Raramente</label>
+        <label><input type="radio" name="q1" value="3"> Às vezes</label>
+        <label><input type="radio" name="q1" value="4"> Frequentemente</label>
+        <label><input type="radio" name="q1" value="5"> Sempre</label>
+      </div>
+
+      <div class="question">
+        <p>2. Uso alguma ferramenta de organização.</p>
+        <label><input type="radio" name="q2" value="1" required> Nunca</label>
+        <label><input type="radio" name="q2" value="2"> Raramente</label>
+        <label><input type="radio" name="q2" value="3"> Às vezes</label>
+        <label><input type="radio" name="q2" value="4"> Frequentemente</label>
+        <label><input type="radio" name="q2" value="5"> Sempre</label>
+      </div>
+
+      <div class="question">
+        <p>3. tenho foco durante os estudos ou atividades.</p>
+        <label><input type="radio" name="q3" value="1" required> Nunca</label>
+        <label><input type="radio" name="q3" value="2"> Raramente</label>
+        <label><input type="radio" name="q3" value="3"> Às vezes</label>
+        <label><input type="radio" name="q3" value="4"> Frequentemente</label>
+        <label><input type="radio" name="q3" value="5"> Sempre</label>
+      </div>
+
+      <div class="question">
+        <p>4. Respeitor os horários para um descanso e lazer.</p>
+        <label><input type="radio" name="q4" value="1" required> Nunca</label>
+        <label><input type="radio" name="q4" value="2"> Raramente</label>
+        <label><input type="radio" name="q4" value="3"> Às vezes</label>
+        <label><input type="radio" name="q4" value="4"> Frequentemente</label>
+        <label><input type="radio" name="q4" value="5"> Sempre</label>
+      </div>
+
+      <div class="question">
+        <p>5. Costumo deixar as minhas tarefas para a última hora.</p>
+        <label><input type="radio" name="q5" value="5" required> Nunca</label>
+        <label><input type="radio" name="q5" value="4"> Raramente</label>
+        <label><input type="radio" name="q5" value="3"> Às vezes</label>
+        <label><input type="radio" name="q5" value="2"> Frequentemente</label>
+        <label><input type="radio" name="q5" value="1"> Sempre</label>
+      </div>
+
+      <button type="submit">Ver Resultado</button>
+    </form>
+
+    <div id="result" class="result" style="display: none;"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
